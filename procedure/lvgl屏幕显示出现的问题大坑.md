@@ -39,6 +39,7 @@ lv_result_t lv_mutex_init(lv_mutex_t * mutex)
 
 ## lvgl中GPU STM32-DMA2D
 >其中的DMA2D是将渲染好的数据传输至画布中，而不是guix中用DMA2D将画布数据传输至LTDC缓冲区中。
+>在direct模式下是直接传输至LTDC的背景缓冲区。在partial模式下是搬运至定义的缓冲区，从缓冲区搬移至LTDC读缓冲区是cpu搬运，而且此过程不允许使用DMA2D
 
 ## 硬件中断配置
 >LDTC与DMA2D的中断必须都打开，有一些同步的信号量需要在中断中触发
@@ -49,6 +50,36 @@ lv_result_t lv_mutex_init(lv_mutex_t * mutex)
 ## FMC巨坑
 >fmc的突发必须使能，不然会白色条纹
 
+## 内存安排
+>这里是lvgl中申请内存使用的空间
+```c
+#if LV_USE_STDLIB_MALLOC == LV_STDLIB_BUILTIN
+    /** Size of memory available for `lv_malloc()` in bytes (>= 2kB) */
+    #define LV_MEM_SIZE (24 * 1024* 1024U)          /**< [bytes] */
+
+    /** Size of the memory expand for `lv_malloc()` in bytes */
+    #define LV_MEM_POOL_EXPAND_SIZE 0
+
+    /** Set an address for the memory pool instead of allocating it as a normal array. Can be in external SRAM too. */
+    #define LV_MEM_ADR 0xC0800000     /**< 0: unused*/
+    /* Instead of an address give a memory allocator that will be called to get a memory pool for LVGL. E.g. my_malloc */
+    #if LV_MEM_ADR == 0
+        #undef LV_MEM_POOL_INCLUDE
+        #undef LV_MEM_POOL_ALLOC
+    #endif
+#endif  /*LV_USE_STDLIB_MALLOC == LV_STDLIB_BUILTIN*/
+```
+
+>这里是LTDC读缓存需要的空间
+```c
+#define SDRAM_LCD_BUF_SIZE  1024 * 600 * 2
+uint8_t SDRAM_LCD_BUF[SDRAM_LCD_BUF_SIZE] __attribute__((section(".bss.CANVAS1"),aligned(32),used));
+```
+
+>这里是direct模式下与LTDC的第二个缓冲区
+```c
+uint8_t buf_2_1[MY_DISP_HOR_RES * MY_DISP_VER_RES * BYTE_PER_PIXEL] __attribute__((section(".bss.CANVAS2"),aligned(32),used));
+```
 
 ## fmc还需要将sdram芯片初始化序列
 ```c
