@@ -1,0 +1,196 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.43.1.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: asd asd, asd, LIC=WHYH9-43FFC-ARMXW-QXZUX-QP619-5QZGY
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.43.0.0
+Toolchain Path:  D:\software\Keil_v5\software\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.24
+Assembler:       Armasm.exe V6.24
+Linker/Locator:  ArmLink.exe V6.24
+Library Manager: ArmAr.exe V6.24
+Hex Converter:   FromElf.exe V6.24
+CPU DLL:         SARMCM3.DLL V5.43.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      Segger\JL2CM3.dll V2.99.45.0
+Dialog DLL:      TCM.DLL V1.56.6.0
+ 
+<h2>Project:</h2>
+C:\Users\DKE\Desktop\new\Project.uvprojx
+Project File Date:  12/02/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.24', folder: 'D:\software\Keil_v5\software\ARM\ARMCLANG\Bin'
+Build target 'Target_1'
+".\Objects\Project.axf" - 0 Error(s), 0 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.4.0.pack
+                ARM::CMSIS@6.4.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.4.0
+   * Component: SysTick Version: 1.0.5
+   * Component: OS Tick Version: 1.0.1
+   * Component: RTOS2 Version: 2.3.0
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS-FreeRTOS.11.3.0.pack
+                ARM::CMSIS-FreeRTOS@11.3.0
+                Bundle of FreeRTOS for Cortex-M and Cortex-A
+   * Component: FreeRTOS Variant: Cortex-M Version: 11.3.0
+   * Component: Config Variant: CMSIS RTOS2 Version: 11.3.0
+   * Component: Core Variant: Cortex-M Version: 11.3.0
+   * Component: Event Groups Version: 11.3.0
+   * Component: Heap Variant: Heap_4 Version: 11.3.0
+   * Component: Timers Version: 11.3.0
+
+Package Vendor: lwIP
+                https://www.keil.com/pack/lwIP.lwIP.2.3.0.pack
+                lwIP::lwIP@2.3.0
+                lwIP is a light-weight implementation of the TCP/IP protocol suite
+   * Component: API Version: 2.3.0
+   * Component: CORE Variant: IPv4 Version: 2.3.0
+   * Component: RTOS Variant: CMSIS-RTOS2 Version: 2.3.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.ARM_Compiler.1.7.2.pack
+                Keil::ARM_Compiler@1.7.2
+                Keil ARM Compiler extensions for ARM Compiler 5 and ARM Compiler 6
+   * Component: Event Recorder Variant: DAP Version: 1.5.1
+   * Component: STDOUT Variant: EVR Version: 1.2.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32H7xx_DFP.4.1.3.pack
+                Keil::STM32H7xx_DFP@4.1.3
+                STMicroelectronics STM32H7 Series Device Support
+   * Component: CubeMX Version: 1.0.0
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/Compiler
+  ./RTE/Network
+  ./RTE/RTOS
+  ./RTE/_Target_1
+  ./STM32CubeMX/Target_1/MX_Device
+  ./STM32CubeMX/Target_1/STM32CubeMX/Drivers/CMSIS/Device/ST/STM32H7xx/Include
+  ./STM32CubeMX/Target_1/STM32CubeMX/Drivers/STM32H7xx_HAL_Driver/Inc
+  ./STM32CubeMX/Target_1/STM32CubeMX/Drivers/STM32H7xx_HAL_Driver/Inc/Legacy
+  ./STM32CubeMX/Target_1/STM32CubeMX/Inc
+  D:/software/Keil_v5/pack/ARM/CMSIS-FreeRTOS/11.3.0/CMSIS/RTOS2/FreeRTOS/Include
+  D:/software/Keil_v5/pack/ARM/CMSIS-FreeRTOS/11.3.0/Source/include
+  D:/software/Keil_v5/pack/ARM/CMSIS-FreeRTOS/11.3.0/Source/portable/GCC/ARM_CM7/r0p1
+  D:/software/Keil_v5/pack/ARM/CMSIS/6.4.0/CMSIS/Core/Include
+  D:/software/Keil_v5/pack/ARM/CMSIS/6.4.0/CMSIS/RTOS2/Include
+  D:/software/Keil_v5/pack/Keil/ARM_Compiler/1.7.2/Include
+  D:/software/Keil_v5/pack/lwIP/lwIP/2.3.0/lwip/src/include
+  D:/software/Keil_v5/pack/lwIP/lwIP/2.3.0/ports/cmsis-rtos/include
+  D:/software/Keil_v5/pack/lwIP/lwIP/2.3.0/rte/include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.4.0
+
+   * Component: ARM::CMSIS:OS Tick:SysTick@1.0.5
+      Source file:   CMSIS/RTOS2/Source/os_systick.c
+
+   * Component: ARM::CMSIS:RTOS2:FreeRTOS&Cortex-M@11.3.0
+      Source file:   CMSIS/RTOS2/FreeRTOS/Source/cmsis_os2.c
+      Source file:   CMSIS/RTOS2/FreeRTOS/Source/clib_os.c
+      Include file:  CMSIS/RTOS2/FreeRTOS/Include/freertos_mpool.h
+
+   * Component: ARM::RTOS&FreeRTOS:Config&CMSIS RTOS2@11.3.0
+      Include file:  CMSIS/RTOS2/FreeRTOS/Config/FreeRTOSConfig.h
+
+   * Component: ARM::RTOS&FreeRTOS:Core&Cortex-M@11.3.0
+      Source file:   Source/portable/GCC/ARM_CM7/r0p1/port.c
+      Source file:   Source/list.c
+      Source file:   Source/queue.c
+      Include file:  Source/include/FreeRTOS.h
+      Source file:   Source/tasks.c
+      Include file:  Source/include/queue.h
+      Include file:  Source/include/semphr.h
+      Include file:  Source/include/task.h
+      Source file:   CMSIS/RTOS2/FreeRTOS/Source/freertos_evr.c
+
+   * Component: ARM::RTOS&FreeRTOS:Event Groups@11.3.0
+      Source file:   Source/event_groups.c
+      Include file:  Source/include/event_groups.h
+
+   * Component: ARM::RTOS&FreeRTOS:Heap&Heap_4@11.3.0
+      Source file:   Source/portable/MemMang/heap_4.c
+
+   * Component: ARM::RTOS&FreeRTOS:Timers@11.3.0
+      Include file:  Source/include/timers.h
+      Source file:   Source/timers.c
+
+   * Component: CMSIS:OS Tick(API)@1.0.1
+      Include file:  CMSIS/RTOS2/Include/os_tick.h
+
+   * Component: CMSIS:RTOS2(API)@2.3.0
+      Include file:  CMSIS/RTOS2/Include/cmsis_os2.h
+
+   * Component: Keil::Compiler&ARM Compiler:Event Recorder&DAP@1.5.1
+      Include file:  Config/EventRecorderConf.h
+      Include file:  Include/EventRecorder.h
+      Source file:   Source/EventRecorder.c
+
+   * Component: Keil::Compiler&ARM Compiler:I/O:STDOUT&EVR@1.2.0
+      Source file:   Source/retarget_io.c
+
+   * Component: Keil::Device:CubeMX@1.0.0
+
+   * Component: lwIP::Network&lwIP:API@2.3.0
+      Source file:   lwip/src/api/api_lib.c
+      Source file:   lwip/src/api/api_msg.c
+      Source file:   lwip/src/api/if_api.c
+      Source file:   lwip/src/api/tcpip.c
+      Source file:   lwip/src/api/sockets.c
+      Source file:   lwip/src/api/netbuf.c
+      Source file:   lwip/src/api/netifapi.c
+      Source file:   lwip/src/api/netdb.c
+      Source file:   lwip/src/api/err.c
+
+   * Component: lwIP::Network&lwIP:CORE&IPv4@2.3.0
+      Source file:   lwip/src/core/memp.c
+      Source file:   lwip/src/core/netif.c
+      Source file:   lwip/src/core/altcp.c
+      Source file:   lwip/src/core/def.c
+      Source file:   lwip/src/core/altcp_alloc.c
+      Source file:   lwip/src/core/altcp_tcp.c
+      Include file:  rte/config/lwipopts.h
+      Source file:   lwip/src/core/ip.c
+      Source file:   lwip/src/core/tcp.c
+      Source file:   lwip/src/core/pbuf.c
+      Source file:   lwip/src/core/tcp_in.c
+      Source file:   lwip/src/core/tcp_out.c
+      Source file:   lwip/src/core/sys.c
+      Source file:   lwip/src/core/raw.c
+      Source file:   lwip/src/core/timeouts.c
+      Source file:   lwip/src/core/stats.c
+      Source file:   lwip/src/core/udp.c
+      Source file:   lwip/src/core/init.c
+      Source file:   lwip/src/core/dns.c
+      Source file:   lwip/src/core/inet_chksum.c
+      Source file:   lwip/src/core/mem.c
+      Source file:   lwip/src/core/ipv4/icmp.c
+      Source file:   lwip/src/core/ipv4/dhcp.c
+      Source file:   lwip/src/core/ipv4/autoip.c
+      Source file:   lwip/src/core/ipv4/acd.c
+      Source file:   lwip/src/core/ipv4/ip4_addr.c
+      Source file:   lwip/src/core/ipv4/etharp.c
+      Source file:   lwip/src/core/ipv4/ip4_frag.c
+      Source file:   lwip/src/core/ipv4/ip4.c
+      Source file:   lwip/src/core/ipv4/igmp.c
+
+   * Component: lwIP::Network&lwIP:RTOS&CMSIS-RTOS2@2.3.0
+      Source file:   ports/cmsis-rtos/sys_arch.c
+Build Time Elapsed:  00:00:00
+</pre>
+</body>
+</html>
